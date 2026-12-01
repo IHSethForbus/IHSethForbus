@@ -23,13 +23,13 @@ I work in Technology at Invitation Homes, where I focus on reporting, governance
 Most of my repos are reporting pipelines, automation scripts, and the odd experiment. Feel free to look around.
 
 
-## Favorite Quotes
+## Favorite quotes
 
 - **Salvation comes in the blink of an eye** ~ Gary Goodspeed - Final Space
 - **Never let success get to your head, never let failure get to your heart** ~ Ziad K. Abdelnour
 - **It's easier to wear slippers than to carpet the world** ~ Stuart Smalley - SNL
 
-
+## Just for fun!
 - 💬 Ask me about ... My vintage 1980's Yamaha ATV collection. 
 - 📫 How to reach me: ... E-Mail is always preferred!
 - ⚡ Fun fact: ... My last name means "Wise one". 
